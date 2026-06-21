@@ -1,0 +1,112 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Quicksand:wght@400;500;600;700&family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,700;0,800;1,700&display=swap');
+@import "tailwindcss";
+
+
+:root {
+  --background: #FFFFFF;
+  --foreground: #3F2A56;
+}
+
+@theme {
+  /* ── Brand Background Palette ── */
+  --color-brand-bg: #FFFFFF;
+  --color-brand-hero: #F5EAF8;
+  --color-brand-highlight: #EFE3FF;
+  --color-brand-accent-section: #F5EAF8;
+  --color-brand-card: #FFFFFF;
+  --color-brand-border: #EADAF5;
+
+  /* ── Text ── */
+  --color-brand-text-primary: #3F2A56;
+  --color-brand-text-secondary: #6B5A7C;
+
+  /* ── Buttons ── */
+  --color-brand-btn-primary: #9B4DE0;
+  --color-brand-btn-hover: #8740CC;
+  --color-brand-accent-pink: #E978A7;
+
+  /* ── Legacy Aliases (used via Tailwind classes) ── */
+  --color-cream: #FFFFFF;
+  --color-pink-light: #FDEAF3;
+  --color-lavender: #EFE3FF;
+  --color-lilac: #EADAF5;
+  --color-lilac-old: #F3D7FF;
+  --color-purple-text: #3F2A56;
+  --color-purple-secondary: #6B5A7C;
+  --color-purple-primary: #9B4DE0;
+  --color-pink-accent: #E978A7;
+  --color-purple-dark: #2D1B44;
+  --color-purple-deep: #1E0F32;
+
+  /* ── Removed old tokens ── */
+  --color-rose-dusty: #FDEAF3;
+  --color-brown-warm: #8B5E3C;
+  --color-text-dark: #3F2A56;
+
+  --font-sans: 'Quicksand', var(--font-geist-sans), sans-serif;
+  --font-display: 'Outfit', var(--font-geist-sans), sans-serif;
+}
+
+/* ── Global Base ── */
+body {
+  background-color: #FFFFFF;
+  color: #3F2A56;
+  font-family: 'Quicksand', sans-serif;
+  overflow-x: hidden;
+}
+
+/* ── Custom scrollbars ── */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFFFF;
+}
+::-webkit-scrollbar-thumb {
+  background: #EADAF5;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #EFE3FF;
+}
+
+/* ── Animations ── */
+@keyframes soft-float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.animate-soft-float {
+  animation: soft-float 4s ease-in-out infinite;
+}
+
+@keyframes scroll-left {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-scroll-left {
+  animation: scroll-left 30s linear infinite;
+}
+.animate-scroll-left:hover {
+  animation-play-state: paused;
+}
+
+@keyframes purple-glow-pulse {
+  0%, 100% { box-shadow: 0 8px 28px rgba(155, 77, 224, 0.12); }
+  50% { box-shadow: 0 8px 36px rgba(155, 77, 224, 0.22); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out both;
+}
+
+@keyframes scaleUp {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}
+.animate-scaleUp {
+  animation: scaleUp 0.3s ease-out both;
+}
